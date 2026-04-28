@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cloud Services – Utsav</title>
+
+    <style>
+        body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f5f7fa; }
+
+        .navbar {
+            background: #1d3557;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .navbar a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .navbar a:hover { color: #e63946; }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)),
+                        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085') center/cover no-repeat;
+            height: 70vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 50px;
+        }
+        .hero h1 { font-size: 48px; margin: 0; }
+        .hero p { margin-top: 10px; font-size: 18px; max-width: 500px; }
+
+        .hero button {
+            margin-top: 25px;
+            padding: 12px 28px;
+            font-size: 18px;
+            background: #e63946;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .hero button:hover { background: #b81f2c; }
+
+        .features { padding: 50px; text-align: center; }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); }
+
+        .footer {
+            background: #1d3557;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>Utsav Cloud Services</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>Deploying the Future on the Cloud</h1>
+        <p>Fast, secure, scalable cloud hosting using AWS S3 & CloudFront.</p>
+        <button onclick="window.location='about.html'">Learn More</button>
+    </div>
+
+    <div class="features">
+        <h2>Why This Project Stands Out</h2>
+
+        <div class="feature-grid">
+            <div class="card">
+                <h3>⚡ Serverless Hosting</h3>
+                <p>Powered by AWS S3 for fully serverless deployment.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌍 CDN Acceleration</h3>
+                <p>CloudFront delivers your content globally at high speed.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔐 Secure Access</h3>
+                <p>Bucket policies protect your web assets with precision.</p>
+            </div>
+
+            <div class="card">
+                <h3>📈 Infinite Scalability</h3>
+                <p>Your website can handle unlimited traffic seamlessly.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Created by Utsav • Cloud Computing Mini Project</p>
+    </div>
+
+</body>
+</html>
